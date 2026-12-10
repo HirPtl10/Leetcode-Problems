@@ -96,6 +96,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/HirPtl10/Leetcode-Problems/tree/master/0005-longest-palindromic-substring) |
 | [0006-zigzag-conversion](https://github.com/HirPtl10/Leetcode-Problems/tree/master/0006-zigzag-conversion) |
+| [0058-length-of-last-word](https://github.com/HirPtl10/Leetcode-Problems/tree/master/0058-length-of-last-word) |
 | [1143-longest-common-subsequence](https://github.com/HirPtl10/Leetcode-Problems/tree/master/1143-longest-common-subsequence) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/HirPtl10/Leetcode-Problems/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/HirPtl10/Leetcode-Problems/tree/master/2243-calculate-digit-sum-of-a-string) |
