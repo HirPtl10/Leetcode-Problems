@@ -1,24 +1,49 @@
 class Solution {
-    public long subArrayRanges(int[] nums) {
-        int min = 0;
-        int max = 0;
-        long sum = 0;
+    long sumMax(int[] nums) {
+        long contri = 0;
+        Stack<Integer> s = new Stack<>();
+        int n = nums.length;
 
-        for(int i = 0; i < nums.length; i++) {
-            min = nums[i];
-            max = nums[i];
-            for(int j = i; j < nums.length; j++) {
-                if(nums[j] < min) {
-                    min = nums[j];
-                } else if(nums[j] > max) {
-                    max = nums[j];
-                }
+        for(int i = 0; i <= n; i++) {
+            while(!s.isEmpty() && (i == n || nums[s.peek()] <= nums[i])) {
+                int mid = s.pop();
+                int left = (s.isEmpty() ? -1 : s.peek());
+                int right = i;
 
-               int diff = max - min;
-               sum += (long) diff;
+                long diff = (long) (mid - left) * (right - mid);
+                contri += diff * nums[mid];
+            }
+            if(i < n) {
+                s.push(i);
+            }
+        }
+        
+        return contri;
+    }
+
+    long sumMin(int[] nums) {
+        long contri = 0;
+        Stack<Integer> s = new Stack<>();
+        int n = nums.length;
+
+        for(int i = 0; i <= n; i++) {
+            while(!s.isEmpty() && (i == n || nums[s.peek()] >= nums[i])) {
+                int mid = s.pop();
+                int left = (s.isEmpty() ? -1 : s.peek());
+                int right = i;
+
+                long diff = (long) (mid - left) * (right - mid);
+                contri += diff * nums[mid];
+            }
+            if(i < n) {
+                s.push(i);
             }
         }
 
-        return sum;
+        return contri;
+    }
+
+    public long subArrayRanges(int[] nums) {
+        return sumMax(nums) - sumMin(nums);
     }
 }
