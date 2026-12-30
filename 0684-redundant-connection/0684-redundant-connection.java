@@ -14,7 +14,6 @@ class Solution {
 
     public int[] findRedundantConnection(int[][] edges) {
         int n = edges.length;
-        @SuppressWarnings("unchecked")
         ArrayList<Edge>[] graph = new ArrayList[n + 1];
         for (int i = 1; i <= n; i++) {
             graph[i] = new ArrayList<>();
