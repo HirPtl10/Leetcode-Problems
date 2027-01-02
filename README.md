@@ -119,6 +119,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0006-zigzag-conversion](https://github.com/HirPtl10/Leetcode-Problems/tree/master/0006-zigzag-conversion) |
 | [0058-length-of-last-word](https://github.com/HirPtl10/Leetcode-Problems/tree/master/0058-length-of-last-word) |
 | [1143-longest-common-subsequence](https://github.com/HirPtl10/Leetcode-Problems/tree/master/1143-longest-common-subsequence) |
+| [1796-second-largest-digit-in-a-string](https://github.com/HirPtl10/Leetcode-Problems/tree/master/1796-second-largest-digit-in-a-string) |
 | [1844-replace-all-digits-with-characters](https://github.com/HirPtl10/Leetcode-Problems/tree/master/1844-replace-all-digits-with-characters) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/HirPtl10/Leetcode-Problems/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/HirPtl10/Leetcode-Problems/tree/master/2053-kth-distinct-string-in-an-array) |
@@ -168,6 +169,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0001-two-sum](https://github.com/HirPtl10/Leetcode-Problems/tree/master/0001-two-sum) |
 | [0037-sudoku-solver](https://github.com/HirPtl10/Leetcode-Problems/tree/master/0037-sudoku-solver) |
+| [1796-second-largest-digit-in-a-string](https://github.com/HirPtl10/Leetcode-Problems/tree/master/1796-second-largest-digit-in-a-string) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/HirPtl10/Leetcode-Problems/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2958-length-of-longest-subarray-with-at-most-k-frequency](https://github.com/HirPtl10/Leetcode-Problems/tree/master/2958-length-of-longest-subarray-with-at-most-k-frequency) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/HirPtl10/Leetcode-Problems/tree/master/3331-find-subtree-sizes-after-changes) |
